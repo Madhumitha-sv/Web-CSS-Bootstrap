@@ -1,0 +1,201 @@
+<html>
+<head>
+    <title>Blog-StyleDiary</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@400;500&display=swap">
+	<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500&display=swap" rel="stylesheet">
+	<link href="blogg.css" rel="stylesheet">
+    
+</head>
+
+<body>
+
+<nav id="mainNav">
+	<h1 class="heading"><i class="fa-solid fa-bag-shopping"></i> Style<span>Diary</span></h1>
+	<div class="navbar" id="navLinks">
+		<a href="home.html">HOME</a>
+		<a href="blog.html">BLOG</a>
+		<a href="styleguide.html">STYLE GUIDE</a>
+		<a href="contact.html">CONTACT</a>
+	</div>
+</nav>
+
+<div class="bg" style="background-color:white; text-align:center; padding:45px 20px; border-bottom:1px solid #e8dcc8; width:100%;">
+    <p class="label">Welcome to StyleDiary</p>
+    <h1 style="font-family:'Playfair Display',serif; font-size:34px; color:#1a1a1a;">All Things Fashion</h1>
+    <p class="sub">Outfits, tips and trends — curated just for you</p>
+</div>
+
+ 
+<section class="highlights">
+    <div class="highlights-header">
+        <h2>Highlights of the Week</h2> <hr>
+    </div>
+<div class="highlights-grid">
+    <div class="highlight-card" id="card1">
+        <img src="https://i.pinimg.com/736x/d8/53/fd/d853fdf5eb38cd4525439c3cf9824d55.jpg" alt="Western Style Outfit">
+			<p>Western Style For Every Occasion <span class="badge" style="background:#c9a96e; color:#fff; font-size:9px; padding:3px 7px; border-radius:4px; letter-spacing:1px;">NEW</span></p>
+    </div>
+	<div class="highlight-card"id="card2">
+        <img src="https://i.pinimg.com/1200x/98/79/ae/9879aecc37b4e939b0adc126a8452bf9.jpg" alt="Things Trending">
+			<p>Things That Are Currently Trending <span class="badge" style="background:#1a1a1a; color:#fff; font-size:9px; padding:3px 7px; border-radius:4px; letter-spacing:1px;">HOT</span></p>
+    </div>
+    <div class="highlight-card"id="card3">
+        <img src="https://i.pinimg.com/736x/6b/f4/c8/6bf4c87bdcbc8ec3c5a51b8933711150.jpg" alt="How to Style a Cardigan">
+		   <p>How to Style a Cardigan With Ease <span class="badge" style="background:#6b3f23; color:#fff; font-size:9px; padding:3px 7px; border-radius:4px; letter-spacing:1px;">TIPS</span></p>
+    </div>
+</div>
+</section>
+
+<section class="featured">
+    <img src="https://i.pinimg.com/1200x/8b/24/a8/8b24a823b27645ccbb6307ec72df91d0.jpg" alt="Street Style Chic">
+    <div class="featured-content">
+        <p class="label">Fashion</p>
+        <h2>Street Style Chic In All Brown</h2>
+        <time datetime="2026-03-20">March 20, 2026</time>
+        <p class="desc">From bold earthy tones to effortless minimalism, this season is all about warm neutrals. Discover how to wear brown elegantly from head to toe.</p>
+        <a href="#" class="btn-read" data-bs-toggle="modal" data-bs-target="#readModal">Read More</a>
+    </div>
+</section>
+
+<div class="modal fade" id="readModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="border-radius:8px; font-family:'Poppins',sans-serif;">
+      <div class="modal-header border-0">
+        <h5 class="modal-title" style="font-family:'Playfair Display',serif;">Street Style Chic In All Brown</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" style="font-size:13px; color:#6b3f23; line-height:1.8;">
+        From bold earthy tones to effortless minimalism, this season is all about warm neutrals. Discover how to wear brown elegantly from head to toe.
+        <br><br>
+        <span style="color:#888; font-size:12px;">Full article coming soon on StyleDiary!</span>
+      </div>
+      <div class="modal-footer border-0">
+        <button class="btn btn-dark btn-sm" data-bs-dismiss="modal" style="letter-spacing:1px; font-size:11px;">CLOSE</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="welcomeToast" class="toast align-items-center text-bg-dark border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body" style="font-size:13px; font-family:'Poppins',sans-serif;">
+        Welcome to the Blog! Explore this week's highlights.
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h4>StyleDiary</h4>
+            <p>A personal fashion blog about outfits, trends and everything style.</p>
+        </div>
+		<div>
+            <h4>Pages</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="styleguide.html">Style Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Categories</h4>
+            <ul>
+                <li><a href="#">OOTD</a></li>
+                <li><a href="#">Street Style</a></li>
+                <li><a href="#">Minimal</a></li>
+                <li><a href="#">Shopping</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Follow Us</h4>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Pinterest</a></li>
+                <li><a href="#">YouTube</a></li>
+                <li><a href="#">Facebook</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> StyleDiary. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	
+<script>
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+  
+  var links = document.querySelectorAll('#navLinks a');
+  links.forEach(function(link) {
+    if (link.getAttribute('href') === window.location.pathname.split('/').pop()) {
+      link.style.color = '#CC8339';
+      link.style.fontWeight = 'bold';
+    }
+  });
+
+  var hCards = document.querySelectorAll('.highlight-card');
+  hCards.forEach(function(card) {
+    card.addEventListener('click', function() {
+      hCards.forEach(function(c) { c.style.outline = 'none'; });
+      card.style.outline = '2px solid #c9a96e';
+    });
+  });
+
+  hCards.forEach(function(card) {
+    card.addEventListener('mouseover', function() {
+      document.title = card.querySelector('p').textContent + ' — StyleDiary';
+    });
+    card.addEventListener('mouseout', function() {
+      document.title = 'Blog-StyleDiary';
+    });
+  });
+  
+  window.addEventListener('load', function() {
+    var toast = new bootstrap.Toast(document.getElementById('welcomeToast'), { delay: 4000 });
+    toast.show();
+  });
+  
+  hCards.forEach(function(card) {
+  var caption = card.querySelector('p');
+  caption.style.transition = 'opacity 0.3s';
+  caption.style.opacity = '0';
+  card.addEventListener('mouseover', function() {
+    caption.style.opacity = '1';
+  });
+  card.addEventListener('mouseout', function() {
+    caption.style.opacity = '0';
+  });
+ });
+
+  document.querySelector('.bg').addEventListener('click', function() {
+  document.querySelector('.highlights').scrollIntoView({ behavior: 'smooth' });
+  document.querySelector('.bg').style.cursor = 'pointer';
+ });
+ 
+  document.querySelector('.bg').addEventListener('click', function() {
+  document.querySelector('.highlights').scrollIntoView({ behavior: 'smooth' });
+  document.querySelector('.bg').style.cursor = 'pointer';
+});
+
+var catLinks = document.querySelectorAll('.footer-grid ul li a');
+catLinks.forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    alert(link.textContent + ' posts coming soon!');
+  });
+});
+</script>
+
+</body>
+</html>

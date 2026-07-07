@@ -1,0 +1,252 @@
+<html>
+<head>
+	<title>Home</title>
+	
+	<link href="home.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+	<link rel="preconnect" href="https://fonts.google.com/">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap">
+	<link rel="stylesheet" href="https://fonts.cdnfonts.com/css/sorts-mill-goudy">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC&display=swap">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playwrite+AU+NSW&display=swap">
+</head>
+
+<body>
+<nav>
+	<h1 class="heading"><i class="fa-solid fa-bag-shopping"></i> Style<span>Diary</span></h1>
+	<div class="navbar" id="navLinks">
+		<a href="home.html">HOME</a>
+		<a href="blog.html">BLOG</a>
+		<a href="styleguide.html">STYLE GUIDE</a>
+		<a href="contact.html">CONTACT</a>
+	</div>
+</nav>
+
+<section id="Home">
+<header>
+<div class="image-container">
+	<img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8d29tZW4lMjBmYXNoaW9ufGVufDB8fDB8fHww" alt="Cannot load image">
+	<div class="text-content">
+		<h1>Welcome to Effortless Style, Every Day</h1>
+		<p>Fashion Diary is an inspired style and beauty destination for those who prefer elegance over excess, confidence over trends, and timeless looks over fast fashion.</p>
+		<button name="explore" onclick="explorePage()">EXPLORE NOW</button>
+	</div>
+</div>
+</header>
+
+<div class="modal fade" id="exploreModal" tabindex="-1" aria-labelledby="exploreModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="border-radius:12px; font-family:'Poppins',sans-serif;">
+      <div class="modal-header border-0 pb-0">
+        <h5 class="modal-title" id="exploreModalLabel" style="font-family:'Playfair Display',serif; font-size:1.4rem;">Where would you like to go?</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body pt-2">
+        <p style="color:#888; font-size:0.9rem;">Choose a section to explore StyleDiary.</p>
+        <div id="exploreList" style="display:flex; flex-direction:column; gap:10px;">
+			<div onclick="window.location.href='blog.html'"
+				style="padding:14px 18px; border:1px solid #eee; border-radius:8px; cursor:pointer; font-size:14px;">
+				<i class="fa-solid fa-pen-nib" style="margin-right:10px; color:#c9a96e;"></i> Blog — Latest Posts
+			</div>
+			<div onclick="window.location.href='styleguide.html'"
+				style="padding:14px 18px; border:1px solid #eee; border-radius:8px; cursor:pointer; font-size:14px;">
+				<i class="fa-solid fa-palette" style="margin-right:10px; color:#c9a96e;"></i> Style Guide — Outfit Tips
+			</div>
+			<div onclick="window.location.href='contact.html'"
+				style="padding:14px 18px; border:1px solid #eee; border-radius:8px; cursor:pointer; font-size:14px;">
+				<i class="fa-solid fa-envelope" style="margin-right:10px; color:#c9a96e;"></i> Contact — Get in Touch
+			</div>
+		</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="trending">
+	<h1 class="fits">Trending fits</h1>
+	<div class="cards">
+		<div class="card" data-title="Daily Casual" data-desc="Simple outfit idea for a stylish everyday look" data-bs-toggle="modal" data-bs-target="#cardModal">
+			<img src="https://i.pinimg.com/1200x/3e/70/85/3e7085207c58da7888762bd6298de1d5.jpg" alt="casual">
+			<div class="content">
+				<span class="category">DAILY</span>
+				<p class="desc">Simple outfit idea for a stylish everyday look</p>
+			</div>
+		<div class="date">20.03.26</div>
+		</div>
+		
+		<div class="card" data-title="Vacation Vibes" data-desc="Effortless, breezy, and perfect for sun-soaked days." data-bs-toggle="modal" data-bs-target="#cardModal">
+
+			<img src="https://i.pinimg.com/736x/64/00/94/6400944ac98569c3793791d29cff3af9.jpg" alt="casual">
+			<div class="content">
+				<span class="category">VACATION</span>
+				<p class="desc">Effortless,breezy,and perfect for sun-soaked days.</p>
+			</div>
+		<div class="date">23.03.26</div>
+		</div>
+		
+		<div class="card" data-title="Party Look" data-desc="Simple. Stunning. Unforgettable. The only party dress you'll ever need." data-bs-toggle="modal" data-bs-target="#cardModal">
+			<img src="https://i.pinimg.com/736x/42/38/cd/4238cd1afa7d5013f121f5c646453d61.jpg" alt="casual">
+			<div class="content">
+				<span class="category">PARTY</span>
+				<p class="desc">Simple.Stunning.Unforgettable.The only party dress you'll ever need.</p>
+			</div>
+		<div class="date">26.03.26</div>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade" id="cardModal" tabindex="-1" aria-labelledby="cardModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="border-radius:12px; font-family:'Poppins',sans-serif;">
+      <div class="modal-header border-0 pb-0">
+        <h5 class="modal-title" id="cardModalLabel" style="font-family:'Playfair Display',serif; font-size:1.3rem;"></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p id="cardModalDesc" style="color:#555;"></p>
+        <a href="blog.html" class="btn btn-dark btn-sm mt-2" style="border-radius:6px; font-size:0.82rem; letter-spacing:1px;">READ MORE ON BLOG</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="about">
+  <div class="about-img">
+    <img src="your-photo.jpg" alt="Blogger Photo">
+  </div>
+  <div class="about-bio">
+    <h2>Hi,I'm <span>Madhu Mitha</span></h2>
+    <p>I'm a fashion blogger passionate about style, beauty, and everything in between. I believe fashion is not just about clothes — it's about expressing who you are.</p>
+    <a href="#" class="follow-btn" id="followBtn" onclick="toggleFollow(event)">Follow Me</a>
+  </div>
+</div>
+
+<div class="newsletter">
+	<h2>Stay in Style</h2>
+	<p>Subscribe to get the latest fashion tips and outfit inspiration straight to your inbox.</p>
+	<div class="newsletter-form">
+		<input type="email" id="emailInput" placeholder="Enter your email address">
+		<button id="subscribeBtn" onclick="subscribeNewsletter()">Subscribe</button>
+	</div>
+	<div id="newsletterAlert" class="mt-3" style="display:none; max-width:420px; margin:12px auto 0;"></div>
+</div>
+ 
+<footer>
+  <div class="footer-container">
+    <div class="footer-logo">
+      <h2>StyleDiary</h2>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-pinterest"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> StyleDiary. All Rights Reserved.</p>
+  </div>
+</section>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var links = document.querySelectorAll('#navLinks a');
+  links.forEach(function(link) {
+    if (link.getAttribute('href') === window.location.pathname.split('/').pop()) {
+      link.style.color = '#CC8339';
+      link.style.fontWeight = 'bold';
+    }
+  });
+
+  function explorePage() {
+    document.querySelector('.trending').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  var cards = document.querySelectorAll('.card[data-title]');
+  cards.forEach(function(card) {
+    card.addEventListener('click', function() {
+      document.getElementById('cardModalLabel').textContent = card.getAttribute('data-title');
+      document.getElementById('cardModalDesc').textContent = card.getAttribute('data-desc');
+      cards.forEach(function(c) { c.style.outline = 'none'; });
+      card.style.outline = '2px solid #c9a96e';
+    });
+    card.addEventListener('mouseover', function() {
+      document.title = card.querySelector('.category').textContent + ' — StyleDiary';
+    });
+    card.addEventListener('mouseout', function() {
+      document.title = 'Home';
+    });
+  });
+
+  function toggleFollow(e) {
+    e.preventDefault();
+    var btn = document.getElementById('followBtn');
+    if (btn.textContent === 'Follow Me') {
+      btn.textContent = 'Following';
+      btn.style.backgroundColor = '#c9a96e';
+    } else {
+      btn.textContent = 'Follow Me';
+      btn.style.backgroundColor = '#000';
+    }
+  }
+
+  var emailInput = document.getElementById('emailInput');
+  emailInput.addEventListener('focus', function() {
+    emailInput.style.border = '2px solid #c9a96e';
+  });
+  emailInput.addEventListener('blur', function() {
+    emailInput.style.border = 'none';
+  });
+
+  function subscribeNewsletter() {
+    var email = document.getElementById('emailInput').value;
+    var alertDiv = document.getElementById('newsletterAlert');
+    if (email === '') {
+      alertDiv.className = 'alert alert-warning mt-3';
+      alertDiv.textContent = 'Please enter your email address.';
+      alertDiv.style.display = 'block';
+    } else {
+      alertDiv.className = 'alert alert-success mt-3';
+      alertDiv.textContent = 'Thank you for subscribing!';
+      alertDiv.style.display = 'block';
+      document.getElementById('emailInput').value = '';
+      document.getElementById('subscribeBtn').textContent = 'Subscribed ✓';
+      document.getElementById('subscribeBtn').disabled = true;
+    }
+    setTimeout(function() {
+      alertDiv.style.display = 'none';
+    }, 4000);
+  }
+  
+  document.querySelectorAll('#exploreList div').forEach(function(item) {
+    item.addEventListener('mouseover', function() {
+      item.style.backgroundColor = '#FAF5EB';
+    });
+    item.addEventListener('mouseout', function() {
+      item.style.backgroundColor = '#fff';
+    });
+  });
+</script>
+  
+</script>
+
+</body>
+</html>
